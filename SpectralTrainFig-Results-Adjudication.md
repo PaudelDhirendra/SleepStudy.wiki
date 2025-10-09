@@ -63,7 +63,7 @@ The following density spectra are representative of bad data that should be remo
 
 4.	Clusters of short spikes with waxing/waning amplitude occurring in groups along the density spectra.  This artifact has been noted in studies containing electrical artifact but is most commonly assosciated with ECG artifact and can be affected by the pt’s BPM, HRV and length of QRS complexes. As a result of these variations spikes can occur across most of a pt’s density spectra. In general, spiking in the delta-alpha bands is indicative of wide complex ECG bleed and sigma-beta bands indicative of narrow complex ECG bleed.  This can typically be verified by the presence of horizonal striping on the pt’s EEG Power Density Spectrogram.
 
-[Density Spectra examples available here.](https://github.com/nsrr/SpectralTrainFig/wiki/Density-Spectra-Examples) 
+[Density Spectra examples available here.](https://github.com/PaudelDhirendra/SleepStudy/wiki/Density-Spectra-Examples) 
 
 <a name="spectrogram"></a>
 
@@ -79,7 +79,7 @@ The EEG Power Density Spectrogram represents each signal’s frequency distribut
 
 4.	Most participants will show a noticeable density increase (changing from dark blue to light blue) in the theta and sigma bands due to the predominance of stage 2 sleep and its hallmarks.  This will appear as one or two lighter horizontal stripes that stick out against the background.  When these bands may be indicative of artifact are when there are numerous, thin stripes covering some or all of the frequency range.  This is indicative of electrical artifact or ECG bleed with location varying based on lead placement, BPM, HRV, QRS complexes and when/where leads become loose or broken. 
 
-[Spectrogram examples available here.](https://github.com/nsrr/SpectralTrainFig/wiki/Spectrogram-Examples) 
+[Spectrogram examples available here.](https://github.com/PaudelDhirendra/SleepStudy/wiki/Spectrogram-Examples) 
 
 <a name="SWA"></a>
 
@@ -94,7 +94,7 @@ The SWA log10 Density represents signal density in the 0.5-4.5Hz range as a func
 
 3. Even if all periods of SWA do line up with scored stage 3 sleep these plateaus should present similar densities. If there are periods of sustained SWA whose density varies by over one order of magnitude (i.e plateaus at 3.0 and 4.5 uV2/Hz) it is typically indicative of artifact during one or both periods of SWA and is worth further inspection or removal from he dataset.
 
-[SWA & Hypnogram examples available here.](https://github.com/nsrr/SpectralTrainFig/wiki/Hypnogram-&-SWA-Examples)
+[SWA & Hypnogram examples available here.](https://github.com/PaudelDhirendra/SleepStudy/wiki/Hypnogram-&-SWA-Examples)
 
 <a name="hypnogram"></a>
 
@@ -108,7 +108,7 @@ The Hypnogram is an essential representation of the sleep stages as a function o
 
 3. Verify sleep/wake periods in order to aid in reviewing studies with very busy frequency spectrograms and numerous artifacts caused by extremely fragmented sleep.  All periods scored as wake on the Hypnogram will be removed from analysis and the resulting Density Spectra and bin density summaries, but will be left in the EEG Power Density Spectrogram.
 
-[SWA & Hypnogram examples available here.](https://github.com/nsrr/SpectralTrainFig/wiki/Hypnogram-&-SWA-Examples)
+[SWA & Hypnogram examples available here.](https://github.com/PaudelDhirendra/SleepStudy/wiki/Hypnogram-&-SWA-Examples)
 
 <a name="clean"></a>
 
