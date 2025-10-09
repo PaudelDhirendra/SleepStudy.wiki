@@ -29,4 +29,4 @@ This final density spectra is an example of a study containing both ECG and elec
 
 ![Combined ECG and Electrical Artifact Example](https://sleepdata.org/image/6ljo1b)
 
-[Return to Spectral Results Adjudication](https://github.com/nsrr/SpectralTrainFig/wiki/SpectralTrainFig-Results-Adjudication)
+[Return to Spectral Results Adjudication](https://github.com/PaudelDhirendra/SleepStudy/wiki/SpectralTrainFig-Results-Adjudication)
