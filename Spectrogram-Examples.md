@@ -19,4 +19,4 @@ This horizontal striping pattern is similar to ECG artifact but has a more limit
 
 ![Electrical Artifact Example](https://sleepdata.org/image/Lb2w2e)
 
-[Return to Spectral Results Adjudication](https://github.com/nsrr/SpectralTrainFig/wiki/SpectralTrainFig-Results-Adjudication)
+[Return to Spectral Results Adjudication](https://github.com/PaudelDhirendra/SleepStudy/wiki/SpectralTrainFig-Results-Adjudication)
