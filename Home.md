@@ -19,6 +19,7 @@ A MATLAB App installer is available for *SpectralTrainFig*  at [MATLAB File Exch
 * MATLAB R2013b (v8.2) or later
 * MATLAB Signal Processing Toolbox, available [here](http://www.mathworks.com/products/signal/ "mathworks/products/signal")
 * MATLAB Statistics Toolbox, available [here](http://www.mathworks.com/products/statistics/ "mathworks/products/statistics")
+* MATLAB Curve Fitting Toolbox, available [here](http://www.mathworks.com/products/curvefitting/ "mathworks/products/curvefitting")
 * SpectralTrainFig app for MATALB, available [here](http://www.mathworks.com/matlabcentral/fileexchange/49852-spectraltrainfig#comments "SpectralTrainFig at MathWorks.com Central")
 
 ##### PSG Recording Requirements
